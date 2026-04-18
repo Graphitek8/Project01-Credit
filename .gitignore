@@ -1,0 +1,56 @@
+#Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+#Conda
+conda-env/
+env/
+envs/
+.conda/
+*.conda
+*.env
+
+#Virtual env
+venv/
+.venv/
+
+#Jupyter notebooks junk
+.ipynb_checkpoints/
+
+#Data
+data/
+Data/
+*.csv
+*.xlsx
+*.parquet
+
+#Model files
+*.pkl
+*.joblib
+*.h5
+*.pt
+
+#Environment variables
+.env
+
+#Logs and temp files
+*.log
+*.tmp
+*.temp
+
+#OS generated files
+.DS_Store
+Thumbs.db
+
+#VSCode
+.vscode/
+
+# Build / Distribution
+build/
+dist/
+*.egg-info/
+
+# Misc
+*.bak
+*.swp
